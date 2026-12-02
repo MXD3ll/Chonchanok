@@ -1,6 +1,6 @@
 # 👋 Hi, My Name is Chonchanok Ruaenkaew
 
-![Profile](./profile.webp)
+![Profile](./img/profile.webp)
 
 Welcome to my GitHub profile!
 
